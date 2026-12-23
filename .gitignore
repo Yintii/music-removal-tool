@@ -1,0 +1,5 @@
+/target
+/test
+/sim
+*.wav
+*.mp4
